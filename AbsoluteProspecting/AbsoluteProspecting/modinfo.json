@@ -1,0 +1,16 @@
+{
+  "type": "code",
+  "modid": "absoluteprospectingu",
+  "name": "AbsoluteProspecting",
+  "authors": [
+    "Shacklebottom"
+  ],
+  "contributors": [
+    "Gnomp", "Pure Winter"
+  ],
+  "description": "Absolute Prospecting. Prospect, Absolutely",
+  "version": "1.5.4",
+  "dependencies": {
+    ""
+  }
+}

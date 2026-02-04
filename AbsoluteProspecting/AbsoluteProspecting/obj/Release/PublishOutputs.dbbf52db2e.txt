@@ -1,0 +1,12 @@
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\assets\absoluteprospecting\lang\en.json
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\assets\absoluteprospecting\textures\icons\abpro_large.svg
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\assets\absoluteprospecting\textures\icons\abpro_line.svg
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\assets\absoluteprospecting\textures\icons\abpro_med.svg
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\assets\absoluteprospecting\textures\icons\abpro_small.svg
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\assets\absoluteprospecting\textures\icons\abpro_stone.svg
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\modinfo.json
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\modicon.png
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\AbsoluteProspecting.dll
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\AbsoluteProspecting.deps.json
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\AbsoluteProspecting.pdb
+C:\Users\Phoenix\source\repos\AbsoluteProspecting\AbsoluteProspecting\bin\Release\Mods\mod\publish\SkiaSharp.dll
